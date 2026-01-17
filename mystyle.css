@@ -1,0 +1,115 @@
+/* global styling */
+*{
+    margin:0;
+    padding:0;
+}
+
+body {
+    background-color:beige;
+    font-family:Arial, Helvetica, sans-serif;
+    background-repeat:no-repeat;
+}
+
+/* header */
+.site-init {
+    height:200px;  /*adjusts the height of the header/nav container*/
+}
+
+.navigation-bar {
+    display:flex;
+    justify-content:space-between;
+    width:80%;
+    margin: 20px auto;
+    align-items:cente;
+}
+
+a{
+    color:black;
+    text-decoration: none;
+}
+
+/*utilities */
+.link-selected{
+    color: rgb(108, 8 ,8);
+    text-decoration: underline;
+
+}
+
+.menu {
+
+}
+
+.menu a{
+    margin-right:30px;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+.dish-month-container {
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    width:80%;
+    margin: 0 auto;
+    gap:10px;
+
+}
+
+.dish-month-image img {
+    border-radius:5px;
+}
+
+.dish-month-img{
+    margin-right: 20px;
+    
+
+}
+
+.dish-month-text h2 {
+    font-size: 38px;
+}
+
+.dish-month-text p{
+    font-size:14px;
+    margin:10px 0;
+}
+
+.dish-month-text .text-flex{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+}
+
+.text-flex p {
+    font-size:22px;
+}
+
+.text-flex a { /* this is button */
+    background-color:#222222;;
+    padding:10px;
+    border-radius:5px;
+    color:white;
+    text-decoration:none;
+}
+
+
+
+/* all dishes */
+.all-dishes-container {
+    width:80%;
+    margin: 0 auto;
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    color:white;
+    gap:10px;
+   
+    
+}
+
+.dish-container{
+    background-color:#222222;
+    border-radius:4px;
+}
+
+/* main */
+
