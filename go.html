@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resturaunt Project</title>
+    <script src="https://kit.fontawesome.com/337be747ec.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+    <header class="site-init">
+        <div class="navigation-bar">
+            <div><i class="fa-solid fa-bars"></i></div>
+            <div>
+                <h1>Lorem</h1>
+            </div>
+            <nav class="menu">
+                <a class="link-selected" href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="go.html">To go</a>
+            </nav>
+            <div>
+                <i class="fa-solid fa-cart-arrow-down"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="form-flex">
+            <section class="payment-img">
+                <img src="ambitious-studio-rick-barrett-1N8MX5e1esA-unsplash.jpg" alt="" width="500">
+            </section>
+            <section class="form-container">
+                <h2>Product Title</h2>
+                <form action="">
+                    <div class="form-control">
+                        <label>Size:</label>
+                        <select name="" id="" required>
+                            <option value="" selected disabled>-- Select a size --</option>
+                            <option value="small">Small</option>
+                            <option value="medium">Medium</option>
+                            <option value="large">Large</option>
+                        </select>   
+                    </div>
+                    <div class="form-control">
+                        <label>Price:</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-control">
+                        <label>Quantity</label>
+                        <input type="number" value="0" required>
+                    </div>
+                    <div class="form-control">
+                        <label>Description</label>
+                        <textarea name="description" id="description"></textarea>
+                    </div>
+                    <button class="btn">Add to Cart</button>
+                </form>
+            </section>
+        </div>
+
+        <section class="container">
+            <div class="payment-form-flex">
+                <section class="payment-container">
+                    <h2 class="form-control-1">Payment info</h2>
+                    <div class="form-control-1">
+                        <label>First Name:</label>
+                        <input type="text" required class="form-input-control">
+                    </div>
+                    <div class="form-control-1">
+                        <label>Last Name:</label>
+                        <input type="text" required class="form-input-control">
+                    </div>
+                    <div class="form-control-1">
+                        <label>Email:</label>
+                        <input type="email" required class="form-input-control">
+                    </div>
+                    <div class="form-control-1">
+                        <label>Phone:</label>
+                        <input type="number" required class="form-input-control">
+                    </div>
+                    <div class="form-control-1">
+                        <label>Address Line 1</label>
+                        <input type="text" required class="form-input-control">
+                    </div>
+                    <div class="form-control-1">
+                        <label>Adress Line 2</label>
+                        <input type="text" required class="form-input-control">
+                    </div>
+                    <div class="form-control-1">
+                        <label>City</label>
+                        <input type="text" required class="form-input-control">
+                    </div>
+                    <div class="form-control-1">
+                        <label>State</label>
+                        <input type="text" required class="form-input-control">
+                    </div>
+                    <div class="form-control-1">
+                        <label>Zip Code</label>
+                        <input type="number"  value="" required class="form-input-control">
+                    </div>
+                    <div class="form-control-1">
+                        <label for="country">Country:</label>
+                        <select id="country" name="country">
+                            <option value="US">United States</option>
+                            <option value="CA">Canada</option>
+                            <option value="GB">United Kingdom</option>
+                        </select> 
+                    </div>
+                    <div class="form-control-1">
+                        <label for="payment-method">Payment Method:</label>
+                        <select id="payment-method">
+                            <option value="visa">Visa</option>
+                            <option value="bank">Bank</option>
+                            <option value="paypal">Paypal</option>
+                            <option value="cashapp">Cashapp</option>
+                        </select>
+                        <button class="btn">Submit</button>
+                    </div>
+
+
+                </section>
+            </div>
+        </section>
+    </main>
+    
+</body>
+</html>

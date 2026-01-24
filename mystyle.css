@@ -29,15 +29,19 @@ a{
 }
 
 /*utilities */
+.container { /*to go container form */
+    width:80%;
+    margin:50px auto;
+    
+
+
+}
 .link-selected{
     color: rgb(108, 8 ,8);
     text-decoration: underline;
 
 }
 
-.menu {
-
-}
 
 .menu a{
     margin-right:30px;
@@ -113,3 +117,76 @@ a{
 
 /* main */
 
+
+
+
+/* to-go */
+.payment-img img{
+    border-radius:5px
+}
+
+.payment-img {
+    background-color:white;
+    padding:10px;
+    border-radius:5px;
+    box-shadow:-5px 7px 5px #222222;
+}
+.form-flex {
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items:center;
+    gap:50px;
+}
+
+.form-container {
+    background-color:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:-5px 7px 5px #222222;
+    
+
+}
+
+.btn {
+    background-color:#222222;;
+    padding:10px;
+    border-radius:5px;
+    color:white;
+    text-decoration:none;
+    
+}
+
+.form-control input,textarea,select{
+    margin: 5px auto;
+    width:100%;
+    padding:3px;
+}
+
+.payment-form-flex {
+    display:Flex;
+    justify-content:center;
+    
+    
+}
+
+.payment-container {
+    margin-left:550px;
+    width:15%;
+    background-color:white;
+    padding:10px;
+    padding-right:29px;
+    border-radius:10px;
+    box-shadow:-5px 7px 5px #222222;
+    
+}
+
+.form-control-1 {
+    margin:5px auto;
+    width:80%;
+    
+}
+
+.form-input-control {
+    width:100%;
+}
