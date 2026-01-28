@@ -4,21 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Resturaunt Project</title>
+    <script src="https://kit.fontawesome.com/337be747ec.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="mystyle.css">
     <link rel="stylesheet" href="tables.css">
 </head>
 
 <body>
-    <header>
-        <div>
-            <h1>My Awesome Resturaunt</h1>
+    <header class="site-init">
+        <div class="navigation-bar">
+            <div><i class="fa-solid fa-bars"></i></div>
+            <div>
+                <h1>Lorem</h1>
+            </div>
+            <nav class="menu">
+                <a href="index.html">Home</a>
+                <a class="link-selected" href="menu.html">Menu</a>
+                <a href="go.html">To go</a>
+            </nav>
+            <div>
+                <i class="fa-solid fa-cart-arrow-down"></i>
+            </div>
         </div>
     </header>
 
-    <section>
-        <h2>Welcome to your favorite place</h2>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit eum assumenda mollitia quae corporis odio?</p>
-        <div>
-            <table>
+    <main class="container">
+        <section class="menu-section">
+            <h2>Welcome to your favorite place</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit eum assumenda mollitia quae corporis odio?</p>
+            <div class="table-wrapper">
+                <table>
                 <thead>
                     <tr>
                         <th>ID</th>
@@ -58,6 +72,7 @@
                 </tbody>    
             </table>
         </div>
-    </section>
+        </section>
+    </main>
 </body>
 </html>

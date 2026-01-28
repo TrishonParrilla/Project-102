@@ -28,42 +28,44 @@
     <main class="container">
         <div class="form-flex">
             <section class="payment-img">
-                <img src="ambitious-studio-rick-barrett-1N8MX5e1esA-unsplash.jpg" alt="" width="500">
+                <img src="yalamber-limbu-UyJee3dGNn0-unsplash.jpg" alt="" width="500">
             </section>
-            <section class="form-container">
-                <h2>Product Title</h2>
-                <form action="">
-                    <div class="form-control">
-                        <label>Size:</label>
-                        <select name="" id="" required>
-                            <option value="" selected disabled>-- Select a size --</option>
-                            <option value="small">Small</option>
-                            <option value="medium">Medium</option>
-                            <option value="large">Large</option>
-                        </select>   
-                    </div>
-                    <div class="form-control">
-                        <label>Price:</label>
-                        <input type="text" required>
-                    </div>
-                    <div class="form-control">
-                        <label>Quantity</label>
-                        <input type="number" value="0" required>
-                    </div>
-                    <div class="form-control">
-                        <label>Description</label>
-                        <textarea name="description" id="description"></textarea>
-                    </div>
-                    <button class="btn">Add to Cart</button>
-                </form>
+            <section class="payment-img-2">
+                <img src="davey-gravy-BUfbVXqAt1A-unsplash.jpg" alt="" width="500">
             </section>
-        </div>
+            <div class="product-payment-wrapper">
+                <section class="form-container">
+                    <h2>Product Title</h2>
+                    <form action="">
+                        <div class="form-control">
+                            <label>Size:</label>
+                            <select name="" id="" required>
+                                <option value="" selected disabled>-- Select a size --</option>
+                                <option value="small">Small</option>
+                                <option value="medium">Medium</option>
+                                <option value="large">Large</option>
+                            </select>   
+                        </div>
+                        <div class="form-control">
+                            <label>Price:</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-control">
+                            <label>Quantity</label>
+                            <input type="number" value="0" required>
+                        </div>
+                        <div class="form-control">
+                            <label>Description</label>
+                            <textarea name="description" id="description"></textarea>
+                        </div>
+                        <button class="btn">Add to Cart</button>
+                    </form>
+                </section>
 
-        <section class="container">
-            <div class="payment-form-flex">
                 <section class="payment-container">
                     <h2 class="form-control-1">Payment info</h2>
-                    <div class="form-control-1">
+                    <div class="form-control-1">  
+                    
                         <label>First Name:</label>
                         <input type="text" required class="form-input-control">
                     </div>
@@ -101,7 +103,7 @@
                     </div>
                     <div class="form-control-1">
                         <label for="country">Country:</label>
-                        <select id="country" name="country">
+                        <select id="country" name="country" class="form-input-control">
                             <option value="US">United States</option>
                             <option value="CA">Canada</option>
                             <option value="GB">United Kingdom</option>
@@ -109,7 +111,7 @@
                     </div>
                     <div class="form-control-1">
                         <label for="payment-method">Payment Method:</label>
-                        <select id="payment-method">
+                        <select id="payment-method" class="form-input-control">
                             <option value="visa">Visa</option>
                             <option value="bank">Bank</option>
                             <option value="paypal">Paypal</option>
@@ -117,11 +119,9 @@
                         </select>
                         <button class="btn">Submit</button>
                     </div>
-
-
                 </section>
             </div>
-        </section>
+        </div>
     </main>
     
 </body>
